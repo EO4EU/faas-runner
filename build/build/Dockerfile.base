@@ -1,0 +1,10 @@
+FROM golang:1.24
+
+WORKDIR /build
+
+COPY src src
+COPY go.mod go.mod
+
+RUN mkdir -p bin && go mod tidy &&\
+    go build -tags python -ldflags "-s -w -buildid=" -trimpath -o bin/faas-runner-python src/main.go &&\
+    go build -tags jupyter -ldflags "-s -w -buildid=" -trimpath -o bin/faas-runner-jupyter src/main.go

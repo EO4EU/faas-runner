@@ -1,0 +1,6 @@
+legacy/
+_legacy/
+__pycache__
+tests/
+build/bin
+build/tests

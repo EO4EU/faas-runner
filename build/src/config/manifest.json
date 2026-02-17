@@ -1,0 +1,12 @@
+{
+	"default_event_path": "/config",
+	"event_name": "event",
+	"event_path_variable": "K_EVENT_PATH",
+	"gateway_max_attempts": 240,
+	"gateway_timeout_secs": 5,
+	"name": "FaaS-Runner",
+	"pkg_dir": "/home/app/pkg",
+	"run_dir": "/home/user/run",
+	"username": "user",
+	"version": "0.2.1"
+}
